@@ -1,0 +1,41 @@
+/* Main background */
+body {
+    background-color: #2b0a12 !important;
+}
+
+/* Header bar */
+#header {
+    background: #5a0b1c !important; /* wine color */
+    color: white !important;
+}
+
+/* Branding text */
+#site-name a {
+    color: white !important;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Module headers */
+.module caption {
+    background: #7a1026 !important;
+    color: white !important;
+}
+
+/* Buttons */
+.button, input[type=submit], .submit-row input {
+    background: #7a1026 !important;
+    border: none !important;
+    color: white !important;
+}
+
+/* Table headers */
+th {
+    background: #5a0b1c !important;
+    color: white !important;
+}
+
+/* Links */
+a:link, a:visited {
+    color: #b85c6b !important;
+}
