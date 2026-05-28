@@ -11,7 +11,6 @@ asttokens==3.0.1
 async-lru==2.3.0
 attrs==26.1.0
 audioread==3.1.0
-av==12.0.0
 babel==2.18.0
 beautifulsoup4==4.14.3
 bleach==6.3.0
@@ -41,6 +40,7 @@ executing==2.2.1
 fastapi==0.136.1
 faster-whisper==1.2.1
 fastjsonschema==2.21.2
+ffmpeg-python==0.2.0
 ffmpy==1.0.0
 filelock==3.29.0
 Flask==3.1.3
